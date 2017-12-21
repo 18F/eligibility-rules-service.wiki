@@ -1,1 +1,1 @@
-Welcome to the eligibility-rules-service-exemplar-research wiki!
+Welcome to the eligibility rules service wiki! More info coming soon.
