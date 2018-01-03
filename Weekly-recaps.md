@@ -1,15 +1,30 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
+## Week 3: December 26–29
+
+This was a slower week as part of the team was on leave. 
+
+* Research on potential programs 
+* Scheduling internal conversations
+
+## Week 2: December 18–22
+
+This week we began research into potential programs ahead of reaching out to the federal agencies that run them. 
+
+* Organizing work into the [Project board](https://github.com/18F/eligibility-rules-service/projects/1)
+* Defined [initial criteria](https://github.com/18F/eligibility-rules-service/wiki/Determining-program-suitability) to determine program suitability
+* Began research into potential programs for which to build the service. Identifying program information, agency, and contacts. 
+
 ## Week 1: December 11–15
 
 This week was just getting the project rolling. 
 
-- Initial project planning, time allocation, ritual scheduling
-- Initial meetings with @alexpandel
-- On-boarding @shawnique
-- Organizing Google Drive materials, including project README
-- Decision made to conduct project in the open
-    - GitHub repository created
-    - GitHub Project set up with initial stories 
-- Phone conversation with potential future user which produced useful findings
+* Initial project planning, time allocation, ritual scheduling
+* Initial meetings with @alexpandel
+* On-boarding @shawnique
+* Organizing Google Drive materials, including project README
+* Decision made to conduct project in the open
+    * GitHub repository created
+    * GitHub Project set up with initial stories 
+* Phone conversation with potential future user which produced useful findings
 
