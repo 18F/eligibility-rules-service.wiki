@@ -1,5 +1,13 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
+## Week 4: January 2–5
+
+* Back after the holidays, we dug back in working towards the first two priorities: identifying an agency partner and program.
+* Eliminated a number of potential programs that did not align with our criteria, primarily nutritional programs for which people do apply individually.
+* Developed draft pitch document to share with potential agency partners.
+* Internal 18F meetings to discuss existing contacts within CMS, FNS, ACF.
+* Met with potential agency partner. 
+
 ## Week 3: December 26–29
 
 This was a slower week as part of the team was on leave. 
