@@ -1,5 +1,15 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
+## Week 5: January 8–12
+
+Our week was largely spent preparing for next week’s outreach to potential partner agencies. We now have a fairly focused plan for identifying partner and program. 
+
+This week we:
+* Finalized [explanatory pitch](https://github.com/18F/eligibility-rules-service/files/1627544/eligibility-rules-service-explanation.pdf) document to share with potential partners.
+* Identified contacts at potential partner agencies 
+* Further narrowed down potential programs. We are currently focusing on WIC and non-MAGI Medicaid programs
+* Conducted research into WIC program eligibility criteria.
+
 ## Week 4: January 2–5
 
 Back after the holidays, we dug back in working towards the first two priorities: identifying an agency partner and program.
