@@ -2,7 +2,7 @@ During this engagement we’ll post brief weekly reports on the activities that 
 
 ## Week 6: January 15-19
 
-Our work continued identifying a partner agency and program. So far we’ve had positive conversations with the two agencies we’re focusing on. Both have been enthusiastic and led to scheduling follow-up calls. We’re feeling confident we’ll be able to identify a partner. 
+Our work to identify a partner agency and program continued. So far we’ve had positive conversations with the two agencies we’re focusing on. Both have been enthusiastic and led to scheduling follow-up calls. We’re feeling confident we’ll be able to identify a partner. 
 
 * Began compiling a number of assumptions we need to validate
 * Fruitful initial conversation with potential partner agency; scheduled follow-ups
