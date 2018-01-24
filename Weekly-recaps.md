@@ -1,5 +1,14 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
+## Week 6: January 15-19
+
+This week we continued our work identifying a partner agency. So far we’ve had positive conversations with the two agencies we’re focusing on. Both have been enthusiastic and led to scheduling follow-up calls. We’re feeling confident we’ll be able to identify a partner. 
+
+* Began compiling a number of assumptions we need to validate
+* Fruitful initial conversation with potential partner agency; scheduled follow-ups
+* Conducted research into non-MAGI Medicaid programs
+* Spent some time thinking through short and long term goals
+
 ## Week 5: January 8–12
 
 Our week was largely spent preparing for next week’s outreach to potential partner agencies. We now have a fairly focused plan for identifying partner and program. 
