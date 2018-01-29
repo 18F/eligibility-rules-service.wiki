@@ -1,5 +1,20 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
+## Week 7: January 22-26
+
+The government shutdown affected our work early in the week. While 18F was determined exempt, this project was not and we were not authorized to work on it during the lapse in appropriations. We were able to restart work on Tuesday. Our conversations with potential partners continue to be fruitful. It looks like we will have the opportunity to choose between a couple options for the most suitable path forward. 
+
+**This week we:**
+
+* Made accommodations due to lapse in appropriations on Monday morning; reached out to potential partners regarding scheduled meetings.
+* Restarted work on Tuesday.
+* Conducted fruitful follow-up calls with potential partners. We are very near validating our hypothesis that federal partners are interested in collaborating on such a service.
+* Discussed Vermont’s needs with the 18F Vermont E&E team.
+* Continued research on non-MAGI Medicaid requirements.
+* Developed high-level roadmap and clarified hypotheses we need to validate.
+* Engineer start date pushed back to Feb 19 due to other project constraints.
+
+
 ## Week 6: January 15-19
 
 Our work to identify a partner agency and program continued. So far we’ve had positive conversations with the two agencies we’re focusing on. Both have been enthusiastic and led to scheduling follow-up calls. We’re feeling confident we’ll be able to identify a partner. 
