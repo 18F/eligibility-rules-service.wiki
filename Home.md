@@ -1,1 +1,16 @@
-Welcome to the eligibility rules service wiki! More info coming soon.
+The exploration and development of an eligibility rules service is being pursued in stages, receiving initial funding through TTS's 10X incubator program. The artifacts below are intended to provide visibility into our work for potential collaborators.
+
+## Phase 2: Research
+
+_Ongoing, begun December 2017_
+
+* [Weekly recaps](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps)
+* [Determining program suitability](https://github.com/18F/eligibility-rules-service/wiki/Determining-program-suitability)
+
+## Phase 1: Focus
+_June to July 2017_
+
+The primary question that needed to be answered as part of the initial investigation phase was whether there was a role for TTS to play in the eligibility space, and if so, what opportunities should we pursue. This phase of work led to the focus on an eligibility rules service. In July 2017, the team concluded the investigation sprint. We pitched our conclusions to the review board and received funding for a subsequent phase.
+
+* Phase 1 recommendations (Pitch)
+* Phase 1 recommendations (Longform)
