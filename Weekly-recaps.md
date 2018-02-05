@@ -1,5 +1,18 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
+## Week 8: Jan 29—Feb 2
+
+This week was a bit slower as other projects required more attention and we were in a bit of a holding pattern on some partner communications. This project continues to be a slow burn effort as we prepare for our engineer to join, at which point we anticipate things will begin to move more quickly.
+
+**This week we:**
+
+- Updated README.md to [explain our phased approach](https://github.com/18F/eligibility-rules-service#eligibility-rules-service) and defined the [assumptions we are seeking to validate](https://github.com/18F/eligibility-rules-service#to-be-validated) over the course of this and subsequent phases.
+- Posted our conclusions reports from Phase 1 - [Pitch](https://github.com/18F/eligibility-rules-service/wiki/Phase-1-Recommendations-:-Pitch) - [Longform](https://github.com/18F/eligibility-rules-service/wiki/Phase-1-Recommendations-:-Longform)
+- Prepared initial research questions for policy interviews
+- Some research into FNS child nutrition programs, which we had previously assumed, possibly incorrectly, wouldn’t be a good fit
+- Were reminded of the PIF [School Lunch project](https://github.com/presidential-innovation-fellows/school-meals) which some PIFs worked on with FNS, which is related to our work.
+
+
 ## Week 7: January 22-26
 
 The government shutdown affected our work early in the week. While 18F was determined exempt, this project was not and we were not authorized to work on it during the lapse in appropriations. We were able to restart work on Tuesday. Our conversations with potential partners continue to be fruitful. It looks like we will have the opportunity to choose between a couple options for the most suitable path forward. 
