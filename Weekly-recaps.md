@@ -1,5 +1,14 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
+## Weeks 9-11: Feb 5-23
+
+We’ve fallen behind on our weekly update, but after what felt like a slow couple of weeks, we’ve rocketed ahead with some exciting progress in the last week.
+
+- Through continued conversations with both WIC and Child Nutrition programs at FNS, we’ve validated [our next hypothesis](https://github.com/18F/eligibility-rules-service#white_circle-partners-will-want-to-collaborate-with-us-to-make-this-happen) that there are indeed interested partners at the federal level.
+- We’ve received detailed responses to our questions for both WIC and Child Nutrition to help us [determine program suitability](https://github.com/18F/eligibility-rules-service/wiki/Determining-program-suitability), and feel confident that we’ll be able to [choose which program](https://github.com/18F/eligibility-rules-service/issues/13) to move forward with this week.
+- [Catherine Devlin](https://github.com/catherinedevlin) joined the project full time as our engineer, and has already begun reviewing a few existing, related technologies to inform [our build vs. reuse decision](https://github.com/18F/eligibility-rules-service/issues/16). 
+- Catherine’s also determined that [prototyping during this phase](https://github.com/18F/eligibility-rules-service/issues/44) would be worthwhile and should be possible, and has chosen the technology stack for that prototype.
+
 ## Week 8: Jan 29—Feb 2
 
 This week was a bit slower as other projects required more attention and we were in a bit of a holding pattern on some partner communications. This project continues to be a slow burn effort as we prepare for our engineer to join, at which point we anticipate things will begin to move more quickly.
