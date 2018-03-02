@@ -1,6 +1,6 @@
 
 
-> Note: [@edmullen](https://github.com/edmullen), [@alexpandel](https://github.com/alexpandel), and Ric Miller conducted a TTS 10x Incubator “investigation sprint” seeking to identify what role, if any, TTS should play in the public benefits eligibility and legacy modernization space. This document is a deep dive into our findings. See also the shorter [pitch for Phase 2 funding](https://github.com/18F/eligibility-rules-service/wiki/Phase-1-Recommendations-(Pitch)).
+> Note: [@edmullen](https://github.com/edmullen), [@alexpandel](https://github.com/alexpandel), and Ric Miller conducted a TTS 10x Incubator “investigation sprint” seeking to identify what role, if any, TTS should play in the public benefits eligibility and legacy modernization space. This document is a deep dive into our findings. See also the shorter [pitch for Phase 2 funding](https://github.com/18F/eligibility-rules-service/wiki/Phase-1-Recommendations-:-Pitch).
 
 ## The world we have now...
 
@@ -87,7 +87,7 @@ We see 3 tracts of work:
 
 #### Proposal for 150K Incubator discovery sprint
 
-Deep dive research around [building an API-based rules web service for a human services program](https://github.com/18F/eligibility-rules-service/wiki/Phase-1-Recommendations-(Pitch)), probably around SNAP or TANF.
+Deep dive research around [building an API-based rules web service for a human services program](https://github.com/18F/eligibility-rules-service/wiki/Phase-1-Recommendations-:-Pitch), probably around SNAP or TANF.
 
 #### Why this approach
 
