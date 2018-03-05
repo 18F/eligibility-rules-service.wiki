@@ -1,5 +1,17 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
+## Week 12: Feb 26—March 2
+
+It’s been a productive week! Selecting a partner to work with took a bit longer than anticipated, but we are excited to have crossed that bridge. Our work has taken a much more concrete turn as we work to validate the [remaining hypotheses](https://github.com/18F/eligibility-rules-service#to-be-validated) from this phase of work and prepare for the next.
+
+This week we:
+
+- [Decided to move forward with WIC](https://github.com/18F/eligibility-rules-service/wiki/Determining-program-suitability#choosing-our-first-program-partner) as our first partner, and set up weekly calls with the WIC team moving forward.
+- Identified several other potential opportunities outside the scope of this project for 18F/TTS to potentially partner with the Child Nutrition team, which 18F/TTS will be exploring over the coming weeks. 
+- Began [translating WIC’s eligibility criteria into plain language](https://github.com/18F/eligibility-rules-service/issues/55) to help with translation into code.
+- Began [building the skeleton](https://github.com/18F/eligibility-rules-service/issues/61) of a RESTful web service.
+- Started putting thought into our pitch to extend this project into Phase 3.
+
 ## Weeks 9-11: Feb 5-23
 
 We’ve fallen behind on our weekly update, but after what felt like a slow couple of weeks, we’ve rocketed ahead with some exciting progress in the last week.
