@@ -1,10 +1,21 @@
 During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
 
-## Week 12: Feb 26—March 2
+## Week 13: March 5–9
+
+We made a lot of progress this past week. After having spent many weeks getting us to a position where we could start seeing some outcomes, we finally are. The prototype is functional, if incomplete. Our understanding of the policy requirements is far greater, if incomplete. And we’re learning more about the state context, if incomplete. We're progressively filling in blanks.
+
+**This week, we:**
+- Conducted fruitful working sessions with WIC team to better understand the regulations and implementation guidance 
+- Translated rules into guidance for development
+- Have working code of the rudimentary prototype that we demoed to WIC
+- Secured our first state partner
+- Sketched out the direction for the next phase of work
+
+## Week 12: Feb 26–March 2
 
 It’s been a productive week! Selecting a partner to work with took a bit longer than anticipated, but we are excited to have crossed that bridge. Our work has taken a much more concrete turn as we work to validate the [remaining hypotheses](https://github.com/18F/eligibility-rules-service#to-be-validated) from this phase of work and prepare for the next.
 
-This week we:
+**This week we:**
 
 - [Decided to move forward with WIC](https://github.com/18F/eligibility-rules-service/wiki/Determining-program-suitability#choosing-our-first-program-partner) as our first partner, and set up weekly calls with the WIC team moving forward.
 - Identified several other potential opportunities outside the scope of this project for 18F/TTS to potentially partner with the Child Nutrition team, which 18F/TTS will be exploring over the coming weeks. 
@@ -12,7 +23,7 @@ This week we:
 - Began [building the skeleton](https://github.com/18F/eligibility-rules-service/issues/61) of a RESTful web service.
 - Started putting thought into our pitch to extend this project into Phase 3.
 
-## Weeks 9-11: Feb 5-23
+## Weeks 9-11: Feb 5–23
 
 We’ve fallen behind on our weekly update, but after what felt like a slow couple of weeks, we’ve rocketed ahead with some exciting progress in the last week.
 
@@ -21,7 +32,7 @@ We’ve fallen behind on our weekly update, but after what felt like a slow coup
 - [Catherine Devlin](https://github.com/catherinedevlin) joined the project full time as our engineer, and has already begun reviewing a few existing, related technologies to inform [our build vs. reuse decision](https://github.com/18F/eligibility-rules-service/issues/16). 
 - Catherine’s also determined that [prototyping during this phase](https://github.com/18F/eligibility-rules-service/issues/44) would be worthwhile and should be possible, and has chosen the technology stack for that prototype.
 
-## Week 8: Jan 29—Feb 2
+## Week 8: Jan 29–Feb 2
 
 This week was a bit slower as other projects required more attention and we were in a bit of a holding pattern on some partner communications. This project continues to be a slow burn effort as we prepare for our engineer to join, at which point we anticipate things will begin to move more quickly.
 
@@ -34,7 +45,7 @@ This week was a bit slower as other projects required more attention and we were
 - Were reminded of the PIF [School Lunch project](https://github.com/presidential-innovation-fellows/school-meals) which some PIFs worked on with FNS, which is related to our work.
 
 
-## Week 7: January 22-26
+## Week 7: January 22–26
 
 The government shutdown affected our work early in the week. While 18F was determined exempt, this project was not and we were not authorized to work on it during the lapse in appropriations. We were able to restart work on Tuesday. Our conversations with potential partners continue to be fruitful. It looks like we will have the opportunity to choose between a couple options for the most suitable path forward. 
 
@@ -49,7 +60,7 @@ The government shutdown affected our work early in the week. While 18F was deter
 * Engineer start date pushed back to Feb 19 due to other project constraints.
 
 
-## Week 6: January 15-19
+## Week 6: January 15–19
 
 Our work to identify a partner agency and program continued. So far we’ve had positive conversations with the two agencies we’re focusing on. Both have been enthusiastic and led to scheduling follow-up calls. We’re feeling confident we’ll be able to identify a partner. 
 
