@@ -1,4 +1,13 @@
-During this engagement we’ll post brief weekly reports on the activities that have taken place during each of the 12 weeks of this project. 
+During this engagement we’ll post brief weekly reports on the activities that have taken place during this project. 
+
+## Week 16: October 15-19, 2018
+We were hoping to have a few client meetings completed by this week, but have been delayed due to a couple of reasons:
+- Hurricanes Florence and Michael (we were supposed to be working with the South Eastern Regional Office)
+- Restart of project, as we had originally expected that the project would only be staffed by November, 2018
+
+**This week, we:**
+- Published the [2nd blog post](https://18f.gsa.gov/2018/10/16/exploring-a-new-way-to-make-eligibility-rules-easier-to-implement/)
+- Started a [fresh prototype using `Python`](https://github.com/18F/new_rules/tree/master/new_rules) based on _our interpretation of the D-SNAP rules_
 
 ## Week 13: March 5–9
 
