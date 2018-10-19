@@ -7,7 +7,7 @@ We were hoping to have a few client meetings completed by this week, but have be
 
 **This week, we:**
 - Published the [2nd blog post](https://18f.gsa.gov/2018/10/16/exploring-a-new-way-to-make-eligibility-rules-easier-to-implement/)
-- Started a [fresh prototype using `Python`](https://github.com/18F/new_rules/tree/master/new_rules) based on _our interpretation of the D-SNAP rules_
+- Started a [fresh prototype using `Python`](https://github.com/18F/new_rules/tree/master/new_rules) based on _our interpretation_ of the D-SNAP rules
 
 ## Week 13: March 5–9
 
