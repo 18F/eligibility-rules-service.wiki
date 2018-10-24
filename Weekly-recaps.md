@@ -1,15 +1,103 @@
-During this engagement we’ll post brief weekly reports on the activities that have taken place during this project. 
+During this engagement we’ll post brief weekly reports on the activities that have taken place during this project.
 
-## Week 16: October 15-19, 2018
-We were hoping to have a few client meetings completed by this week, but have been delayed due to a couple of reasons:
-- Hurricanes Florence and Michael (we were supposed to be working with the South Eastern Regional Office)
+---
+ 
+## PHASE 3 - October 1, 2018 to Present
+
+### Week 3: October 15-19
+We were hoping to have a few partner meetings completed by this week, but have been delayed due to a couple of reasons:
+- Hurricanes Florence and Michael (we are supposed to be working with the South Eastern Regional Office)
 - Restart of project, as we had originally expected that the project would only be staffed by November, 2018
 
 **This week, we:**
-- Published the [2nd blog post](https://18f.gsa.gov/2018/10/16/exploring-a-new-way-to-make-eligibility-rules-easier-to-implement/)
+- Published the second blog post[Exploring a new way to make eligibility rules easier to implement](https://18f.gsa.gov/2018/10/16/exploring-a-new-way-to-make-eligibility-rules-easier-to-implement/)
 - Started a [fresh prototype using `Python`](https://github.com/18F/new_rules/tree/master/new_rules) based on _our interpretation_ of the D-SNAP rules
 
-## Week 13: March 5–9
+---
+
+### Week 2: October 8–12
+
+With Ed still wrapping up loose ends on other projects, Vraj has become well acquainted with the prior work and has started to formulate the approach we'll be taking. We've developed a rough plan for the project. Hurricane Michael hit this week and will affect partner availability.
+
+The first four weeks will be a discovery phase of work to develop a clear idea of where we’d like to be at the end of this phase and identify our goal for the Minimum Viable Product of a D-SNAP eligibility web service. After this, we’ll move into a phase of building that MVP, which will involve working with partners to deeply understand the policy and build it. And we anticipate the last phase will be about testing and adjusting that MVP based on feedback from the state partners.
+
+**This week, we:**
+- Conducted Phase 3 kick-off with 10x team
+- Published the first of two blog posts on the project, [Implementing rules without a rules engine](https://18f.gsa.gov/2018/10/09/implementing-rules-without-rules-engines/)
+
+---
+
+### Week 1: October 1-5
+
+We are just getting rolling this week. Vraj has joined the project and is getting acclimated and reviewing the prior work. Our partner is not able to get started quite yet, as they are supporting the Hurricane Florence recovery effort. 
+
+**This week, we:**
+- Onboarded Vraj
+- Touched base with federal partner
+
+---
+
+### May through September 2018
+
+After having been approved for funding for Phase 3, we ran into a number of challenges that forced us to slow down and adjust course. These delays set us back for a while, but Ed continued allocating a small amount of time each week to put back in place the conditions needed to proceed.
+
+The agency we'd been working with let us know that they would not be able to provide further assistance. This was a known risk. We believe in rooting our work in real world challenges, so we needed to find another program that we could work with that would meet our [Program suitability criteria](https://github.com/18F/eligibility-rules-service/wiki/Determining-program-suitability#program-suitability-criteria). 
+
+We began speaking with other agencies and programs to identify a good fit. On July 25, Ed and Alex [presented the project](https://github.com/18F/eligibility-rules-service/blob/master/assets/roadshow-brief.pdf) and discussed what the collaboration would look like. This effort paid off, as we will be working with the [D-SNAP program](https://fns-prod.azureedge.net/sites/default/files//snap/D-SNAP_Disaster.pdf) within USDA's Food & Nutrition Service.
+
+Securing a partner took longer than expected. Once secured, we were able to re-open the 18F staffing requests to put together a team. Given the end of the fiscal year, other projects that needed to be completed in FY18 took priority. Once the new fiscal year began, we were able to get [Vraj Mohan](https://github.com/vrajmohan) to join the effort, and Ed was able to complete other work to re-focus in the eligibility rules service.
+
+---
+
+## PHASE 2 - December 2017–April 2018
+
+### April 16–19
+
+This week our work in this phase culminates in presenting our work and findings to TTS leadership and requesting funding to proceed to Phase 3.   
+
+**This week, we:**
+- On Monday, we pitched the 10x Program Advisory Board for Phase 3 funding. [View presentation](https://github.com/18F/eligibility-rules-service/blob/master/assets/Pitch%20for%20Phase%203%20-%20Eligibility%20rules%20service.pdf)
+- On Friday, we were notified that our funding was approved "to develop minimum viable products, conduct market analysis, create a business strategy, and plan for long-term product sustainability".
+
+**What's next?**
+- We'll likely have a brief pause prior to kicking off the next phase of work, but anticipating starting back soon.
+
+--- 
+
+### Weeks 17–18: April 1-14
+
+As we are drawing down the last of our budget, these last two weeks have been focused on Catherine putting the final touches on the prototype. 
+
+**This week, we:**
+- Finished work on [the prototype](https://github.com/18F/eligibility-rules-service/tree/master/eligibility_rules_server#using-the-api)
+- Finished work on the [Phase 3 pitch presentation](https://github.com/18F/eligibility-rules-service/blob/master/assets/Pitch%20for%20Phase%203%20-%20Eligibility%20rules%20service.pdf)
+- Put pencils down until our Phase 2 10x review.
+
+---
+
+### Week 16: March 26-30
+
+Things have been coming together nicely. We're nearing the end of the project and budget, so this will be the last week with the full team working full speed.
+
+**This week, we:**
+- Further refined the prototype, building in more eligibility rules
+- Drafted our Phase 3 pitch to the the 10x Program Advisory Board for Phase 3 funding
+- [Andrew Burnes](https://github.com/apburnes) quickly [created a form](https://eligibility-rules-form.fr.cloud.gov/) that allows folks who aren't comfortable using the command line to try our the prototype 
+
+---
+
+### Weeks 14–15: March 19–23
+
+During these two weeks, we learned a lot more about the state perspective and began work to build out state-specific rules in the prototype.
+
+**This week, we:**
+- Conducted research on Arizona and Oregon WIC eligibility rules and systems, including reviews of materials online and conversations with state WIC agencies
+- Continued development of the federal baseline rules in the prototype
+- Began building out Arizona-specific eligibility rules into the prototype
+
+---
+
+### Week 13: March 5–9
 
 We made a lot of progress this past week. After having spent many weeks getting us to a position where we could start seeing some outcomes, we finally are. The prototype is functional, if incomplete. Our understanding of the policy requirements is far greater, if incomplete. And we’re learning more about the state context, if incomplete. We're progressively filling in blanks.
 
@@ -20,7 +108,9 @@ We made a lot of progress this past week. After having spent many weeks getting 
 - Secured our first state partner
 - Sketched out the direction for the next phase of work
 
-## Week 12: Feb 26–March 2
+---
+
+### Week 12: Feb 26–March 2
 
 It’s been a productive week! Selecting a partner to work with took a bit longer than anticipated, but we are excited to have crossed that bridge. Our work has taken a much more concrete turn as we work to validate the [remaining hypotheses](https://github.com/18F/eligibility-rules-service#to-be-validated) from this phase of work and prepare for the next.
 
@@ -32,7 +122,9 @@ It’s been a productive week! Selecting a partner to work with took a bit longe
 - Began [building the skeleton](https://github.com/18F/eligibility-rules-service/issues/61) of a RESTful web service.
 - Started putting thought into our pitch to extend this project into Phase 3.
 
-## Weeks 9-11: Feb 5–23
+---
+
+### Weeks 9-11: Feb 5–23
 
 We’ve fallen behind on our weekly update, but after what felt like a slow couple of weeks, we’ve rocketed ahead with some exciting progress in the last week.
 
@@ -41,7 +133,9 @@ We’ve fallen behind on our weekly update, but after what felt like a slow coup
 - [Catherine Devlin](https://github.com/catherinedevlin) joined the project full time as our engineer, and has already begun reviewing a few existing, related technologies to inform [our build vs. reuse decision](https://github.com/18F/eligibility-rules-service/issues/16). 
 - Catherine’s also determined that [prototyping during this phase](https://github.com/18F/eligibility-rules-service/issues/44) would be worthwhile and should be possible, and has chosen the technology stack for that prototype.
 
-## Week 8: Jan 29–Feb 2
+---
+
+### Week 8: Jan 29–Feb 2
 
 This week was a bit slower as other projects required more attention and we were in a bit of a holding pattern on some partner communications. This project continues to be a slow burn effort as we prepare for our engineer to join, at which point we anticipate things will begin to move more quickly.
 
@@ -53,8 +147,9 @@ This week was a bit slower as other projects required more attention and we were
 - Some research into FNS child nutrition programs, which we had previously assumed, possibly incorrectly, wouldn’t be a good fit
 - Were reminded of the PIF [School Lunch project](https://github.com/presidential-innovation-fellows/school-meals) which some PIFs worked on with FNS, which is related to our work.
 
+---
 
-## Week 7: January 22–26
+### Week 7: January 22–26
 
 The government shutdown affected our work early in the week. While 18F was determined exempt, this project was not and we were not authorized to work on it during the lapse in appropriations. We were able to restart work on Tuesday. Our conversations with potential partners continue to be fruitful. It looks like we will have the opportunity to choose between a couple options for the most suitable path forward. 
 
@@ -68,8 +163,9 @@ The government shutdown affected our work early in the week. While 18F was deter
 * Developed high-level roadmap and clarified hypotheses we need to validate.
 * Engineer start date pushed back to Feb 19 due to other project constraints.
 
+---
 
-## Week 6: January 15–19
+### Week 6: January 15–19
 
 Our work to identify a partner agency and program continued. So far we’ve had positive conversations with the two agencies we’re focusing on. Both have been enthusiastic and led to scheduling follow-up calls. We’re feeling confident we’ll be able to identify a partner. 
 
@@ -78,7 +174,9 @@ Our work to identify a partner agency and program continued. So far we’ve had 
 * Conducted research into non-MAGI Medicaid programs
 * Spent some time thinking through short and long term goals
 
-## Week 5: January 8–12
+---
+
+### Week 5: January 8–12
 
 Our week was largely spent preparing for next week’s outreach to potential partner agencies. We now have a fairly focused plan for identifying partner and program. 
 
@@ -88,7 +186,9 @@ This week we:
 * Further narrowed down potential programs. We are currently focusing on WIC and non-MAGI Medicaid programs
 * Conducted research into WIC program eligibility criteria.
 
-## Week 4: January 2–5
+---
+
+### Week 4: January 2–5
 
 Back after the holidays, we dug back in working towards the first two priorities: identifying an agency partner and program.
 
@@ -99,14 +199,18 @@ This week we:
 * Internal 18F meetings to discuss existing contacts within CMS, FNS, ACF.
 * Met with potential agency partner. 
 
-## Week 3: December 26–29
+---
+
+### Week 3: December 26–29
 
 This was a slower week as part of the team was on leave. 
 
 * Research on potential programs 
 * Scheduling internal conversations
 
-## Week 2: December 18–22
+---
+
+### Week 2: December 18–22
 
 This week we began research into potential programs ahead of reaching out to the federal agencies that run them. 
 
@@ -114,7 +218,9 @@ This week we began research into potential programs ahead of reaching out to the
 * Defined [initial criteria](https://github.com/18F/eligibility-rules-service/wiki/Determining-program-suitability) to determine program suitability
 * Began research into potential programs for which to build the service. Identifying program information, agency, and contacts. 
 
-## Week 1: December 11–15
+---
+
+### Week 1: December 11–15
 
 This week was just getting the project rolling. 
 
