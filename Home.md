@@ -1,11 +1,22 @@
 The exploration and development of an eligibility rules service is being pursued in stages, receiving initial funding through TTS's 10X incubator program. The artifacts below are intended to provide visibility into our work for potential collaborators.
 
+---
+
+## Phase 3
+
+_October 2018 to Present_
+
+* [Weekly recaps](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps#phase-3---october-1-2018-to-present)
+---
+
 ## Phase 2: Research
 
-_Ongoing, begun December 2017_
+_December 2017 to April 2018_
 
-* [Weekly recaps](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps)
+* [Weekly recaps](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps#phase-2---december-2017april-2018)
 * [Determining program suitability](https://github.com/18F/eligibility-rules-service/wiki/Determining-program-suitability)
+
+---
 
 ## Phase 1: Focus
 _June to July 2017_
