@@ -3,6 +3,15 @@ During this engagement we’ll post brief weekly reports on the activities that 
 ---
  
 ## PHASE 3 - October 1, 2018 to Present
+### Week 5: October 29-November 2
+- Had a couple of good meetings with a state and a state vendor consortium who reached out to us after reading our blog posts
+- Had a very fruitful meeting with the Florida state D-SNAP team; scheduled a trip to Tallahassee next week to observe D-SNAP in action
+- Demonstrated the prototype to the Federal D-SNAP team
+- Created a web form so that it is easier to demonstrate the API
+
+### Week 4: October 22-26
+- Continue to enhance the D-SNAP prototype
+- Evaluated using BDD, but decided that writing regular tests would be better bang for the buck!
 
 ### Week 3: October 15-19
 We were hoping to have a few partner meetings completed by this week, but have been delayed due to a couple of reasons:
