@@ -5,7 +5,7 @@ During this engagement we’ll post brief weekly reports on the activities that 
 ## PHASE 3 - October 1, 2018 to Present
 ### Week 5: October 29-November 2
 - Had a couple of good meetings with a state and a state vendor consortium who reached out to us after reading our blog posts
-- Had a very fruitful meeting with the Florida state D-SNAP team; scheduled a trip to Tallahassee next week to observe D-SNAP in action
+- Had a fruitful meeting with the Florida state D-SNAP team; scheduled a trip to Tallahassee next week to observe D-SNAP in action
 - Demonstrated the prototype to the Federal D-SNAP team
 - Created a web form so that it is easier to demonstrate the API
 
@@ -19,7 +19,7 @@ We were hoping to have a few partner meetings completed by this week, but have b
 - Restart of project, as we had originally expected that the project would only be staffed by November, 2018
 
 **This week, we:**
-- Published the second blog post[Exploring a new way to make eligibility rules easier to implement](https://18f.gsa.gov/2018/10/16/exploring-a-new-way-to-make-eligibility-rules-easier-to-implement/)
+- Published the second blog post [Exploring a new way to make eligibility rules easier to implement](https://18f.gsa.gov/2018/10/16/exploring-a-new-way-to-make-eligibility-rules-easier-to-implement/)
 - Started a [fresh prototype using `Python`](https://github.com/18F/new_rules/tree/master/new_rules) based on _our interpretation_ of the D-SNAP rules
 
 ---
