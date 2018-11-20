@@ -3,6 +3,17 @@ During this engagement we’ll post brief weekly reports on the activities that 
 ---
  
 ## PHASE 3 - October 1, 2018 to Present
+
+### Weeks 6-7: Nov 5-16
+Our efforts have started moving at a nice clip now. Given some very reasonable delays due to Hurricane Michael response, we now have good forward progress. The highlight of the last two weeks was a research trip to the Tallahassee area to observe a D-SNAP application period first hand.
+
+In the last two weeks, we...
+
+- Travelled to observe the application period for Florida’s Hurricane Michael D-SNAP response in Gadsden County. Ed was able to observe the full onsite experience from customers arriving at the site, applying, being interviewed, receiving a determination, being issued an EBT card, and if needed going through additional integrity screening. He was able to learn about the systems behind the scenes and observe back office operations. It was a really informative trip and the Dept. of Children and Families staff couldn’t have been more helpful.
+- Conducted a proper re-kicking off session to clarify our immediate needs around scoping our work for the remainder of this phase.
+- Continued a series of working sessions deepening our understanding of the D-SNAP program.
+- Posted an explanation of what we look for in future collaborators to our repository.
+
 ### Week 5: October 29-November 2
 - Had a couple of good meetings with a state and a state vendor consortium who reached out to us after reading our blog posts
 - Had a fruitful meeting with the Florida state D-SNAP team; scheduled a trip to Tallahassee next week to observe D-SNAP in action
