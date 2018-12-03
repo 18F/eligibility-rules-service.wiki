@@ -13,7 +13,7 @@ In the last two weeks, we...
 - Began a series of research calls with SERO contacts. We’re already learning a lot of the different state operations.
 - Have more deeply internalized the lessons learned in Florida observing the diligent work the Florida Dept. of Children & Families.
 - We refined our thinking about what our “Minimum Viable Product” (MVP) should include. By MVP, we mean the minimum amount of functionality that allows us to deliver real value to real users to allow them to use it, so that we might learn what we’re doing right and wrong and correct accordingly.
-- Shared proposed MVP scope with Eliot, who will be sharing internally this week.
+- Shared proposed MVP scope with NO contact, who will be sharing internally this week.
 - Added additional functionality to the rules service.
 
 In the next two weeks, we…
