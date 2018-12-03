@@ -1,8 +1,29 @@
-During this engagement we’ll post brief weekly reports on the activities that have taken place during this project.
+During this engagement we’ll post brief bi-weekly reports on the activities that have taken place during this project.
 
 ---
  
 ## PHASE 3 - October 1, 2018 to Present
+
+### Weeks 8-9: Nov 19-30
+
+The last two weeks have been exciting for Vraj and I. Our research and prototyping is starting to come together and we’re getting a sense of what we hope to be able to complete during this phase of work.
+
+In the last two weeks, we...
+
+- Began a series of research calls with SERO’s Rajonia Roberts and Sabriena Gibbs. We’re already learning a lot of the different state operations.
+- Have more deeply internalized the lessons learned in Florida observing the diligent work the Florida Dept. of Children & Families.
+- We refined our thinking about what our “Minimum Viable Product” (MVP) should include. By MVP, we mean the minimum amount of functionality that allows us to deliver real value to real users to allow them to use it, so that we might learn what we’re doing right and wrong and correct accordingly.
+- Shared proposed MVP scope with Eliot, who will be sharing internally this week.
+- Added additional functionality to the rules service.
+
+In the next two weeks, we…
+
+- Hope to re-engage with Florida DCF who were extremely helpful during our trip there.
+- Plan to finalize our MVP scope.
+- Add a second engineer to the team.
+- Pick up the pace of design and development.
+
+---
 
 ### Weeks 6-7: Nov 5-16
 Our efforts have started moving at a nice clip now. Given some very reasonable delays due to Hurricane Michael response, we now have good forward progress. The highlight of the last two weeks was a research trip to the Tallahassee area to observe a D-SNAP application period first hand.
