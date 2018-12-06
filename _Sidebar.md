@@ -2,6 +2,7 @@
 
 **Phase 3**
 * [Bi-weekly recaps](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps#phase-3---october-1-2018-to-present)
+* [Looking for partners](https://github.com/18F/eligibility-rules-service/blob/master/lets-talk.md)
 
 **Phase 2**
 * [Weekly recaps](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps)
