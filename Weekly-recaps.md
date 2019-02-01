@@ -4,6 +4,34 @@ During this engagement we’ll post brief bi-weekly reports on the activities th
  
 ## PHASE 3 - October 1, 2018 to Present
 
+### Week 18: Jan 28-Feb 1 + Shutdown
+
+#### The federal lapse in government funding affected the progress of this project.
+
+During the partial government shutdown, the team was not able to work on this project. So that set us back five weeks (Weeks 13-17). However, we are able to push out our end date, which we are now projecting as late April, and keep the team together. 
+
+This week we have been getting the gears moving again. There has been a lot of correspondence, planning and scheduling, and development has begun again. Next week we will start [Sprint 3](https://github.com/18F/eligibility-rules-service/milestone/3) with a planning session on Tuesday and Review on Feb 14.
+
+Prior to the shutdown, we failed to report out about weeks 10-12. This was actually a pretty exciting phase, so I'll catch up here. 
+
+#### We're expanding the scope of our MVP.
+
+Our original scope was focused on developing a web service to evaluate anonymous data submitted to the service via the API, run the data against the rules, and send back a response.
+
+![Diagram showing the eligibility rules service — consisting of baseline eligibility rules, disaster specific eligibility rules, and API — receiving data from state system.](https://github.com/18F/eligibility-rules-service/blob/master/assets/mvp-1.jpg)
+
+After learning more about state system capabilities, we expanded our scope. In addition to the rules service portion, we are also going to develop an open source registration app that could be reused and deployed locally to collect applicant data, and then connect to the rules service. These pieces will still be loosely-coupled, so we'll maintain the same separation of responsibilities as previously planned. We think this shift may provide federal agencies with an important resource they could offer to states.
+
+![Same diagram as above, with the addition of an online registration application that is available on GitHub for states to fork and reuse.](https://github.com/18F/eligibility-rules-service/blob/master/assets/mvp-2.jpg)
+
+More information about the MVP is available in [this presentation](https://github.com/18F/eligibility-rules-service/blob/master/assets/Defining-our-MVP.pdf).
+
+#### 18F Advisory Panel
+
+18F primarily hires people on a term basis. Additionally, we always work with partners and work to make ourselves unnecessary. That means transition is in our DNA. We want to make sure there are people at 18F who have background on this project and can potentially help if grow when the inevitable time comes for the current team members to move on. We have established a panel of five 18F folks who will follow the work in a lightweight way. They are [Amy Ashida](https://github.com/amyashida), [Amy Mok](https://github.com/amymok), [Jennifer Damis](https://github.com/jdamis4XD), [Julia Lindpainter](https://github.com/juliaklindpaintner), and [Rebecca Refoy-Sidibe](https://github.com/rrefoy). 🎉
+
+---
+
 ### Weeks 8-9: Nov 19-30
 
 The last two weeks have been exciting for Vraj and I. Our research and prototyping is starting to come together and we’re getting a sense of what we hope to be able to complete during this phase of work.
