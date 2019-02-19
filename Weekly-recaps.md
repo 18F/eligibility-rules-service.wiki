@@ -4,9 +4,35 @@ During this engagement we’ll post brief bi-weekly reports on the activities th
  
 ## PHASE 3 - October 1, 2018 to Present
 
+### Weeks 19, 20: Feb 4-15
+
+Work got back to normal in the last two weeks. Everyone was available and had work to do. Our partners made themselves available to work collaboratively. 
+
+**This week we:**
+
+- Returned to a full development sprint, including bringing all partners into sprint planning and review/retro.
+    - See [work completed this sprint](https://github.com/18F/eligibility-rules-service/milestone/3?closed=1) and [work that didn't get finished](https://github.com/18F/eligibility-rules-service/milestone/3).
+- 18F, FNS, 10x folks met in Alexandria for a project update and discussion with TMF representatives about possible future funding opportunities. 
+- Worked with National Office, Southeast Region, and FL DCF to nail down registration app questions. ( [Mockups](https://gsa.invisionapp.com/share/HGPCH794DE8), [Issue](https://github.com/18F/eligibility-rules-service/issues/118) )
+- Convened the first meeting of our [advisory panel](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps#18f-advisory-panel)
+- Met with DCF IT team for the first time.
+- Met with GSA translation services and determined we will be able to deliver a Spanish version of the registration app.
+
+**Risks:**
+
+- Our hope for the registration app has been to build an MVP version for FNS that can be deployed on FL DCF cloud infrastructure. That path is less certain now given our current understanding. This week we need to identify a path forward.
+
+**Upcoming sprint goals:** 
+
+- Complete eligibility rules service
+- Finalize all registration app fields/data
+- Registration [data persistence](https://www.techopedia.com/definition/8842/persistence-computing) is complete
+
+---
+
 ### Week 18: Jan 28-Feb 1 + Shutdown
 
-#### The federal lapse in government funding affected the progress of this project.
+#### The federal lapse in government funding affected the progress of this project. 
 
 During the partial government shutdown, the team was not able to work on this project. So that set us back five weeks (Weeks 13-17). However, we are able to push out our end date, which we are now projecting as late April, and keep the team together. 
 
