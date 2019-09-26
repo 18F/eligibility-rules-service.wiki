@@ -1,8 +1,14 @@
 During this engagement we’ll post brief bi-weekly reports on the activities that have taken place during this project.
 
 ---
+
+## PHASE 4 - August 2019 to present
+
+It's time to get back to the regular updates! More to come on this soon.
+
+---
  
-## PHASE 3 - October 1, 2018 to Present
+## PHASE 3 - October 1, 2018 to June 2019
 
 ### Weeks 19, 20: Feb 4-15
 
