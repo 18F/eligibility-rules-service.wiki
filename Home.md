@@ -1,13 +1,18 @@
 The exploration and development of an eligibility rules service is being pursued in stages, receiving initial funding through TTS's 10X incubator program. The artifacts below are intended to provide visibility into our work for potential collaborators.
 
+## Phase 4: Scale
+_August 2019 to Present_
+
+In Phase 4, we'll take what we learned from previous phases to several new discovery partners. Our aim is to further validate that across a wide variety of federal eligibility programs, eligibility can be codified in a human-and-machine-readable web service that state or local implementers can hook into and act on. We're currently in conversations with potential partners for this phase; you can read [more about partnering with us here](https://github.com/18F/eligibility-rules-service/blob/master/lets-talk.md) or just [contact us directly](mailto:eligibility-apis-initiative@gsa.gov).
+
 ---
 
-## Phase 3
 
-_October 2018 to Present_
+## Phase 3: Refine
+
+_October 2018 to June 2019_
 
 * [Bi-weekly recaps](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps#phase-3---october-1-2018-to-present)
-* [Looking for partners](https://github.com/18F/eligibility-rules-service/blob/master/lets-talk.md)
 ---
 
 ## Phase 2: Research
