@@ -5,6 +5,8 @@ _August 2019 to Present_
 
 In Phase 4, we'll take what we learned from previous phases to several new discovery partners. Our aim is to further validate that across a wide variety of federal eligibility programs, eligibility can be codified in a human-and-machine-readable web service that state or local implementers can hook into and act on. We're currently in conversations with potential partners for this phase; you can read [more about partnering with us here](https://github.com/18F/eligibility-rules-service/blob/master/lets-talk.md) or just [contact us directly](mailto:eligibility-apis-initiative@gsa.gov).
 
+* [Bi-weekly recaps](https://github.com/18F/eligibility-rules-service/wiki/Weekly-recaps#phase-4)
+
 ---
 
 
