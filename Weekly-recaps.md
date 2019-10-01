@@ -10,6 +10,9 @@ It's time to get back to the regular updates.
 
 The team is currently meeting with programs to introduce the APIs Initiative to them and explore what partnership could look like. We're hoping to have at least one partner identified, and to begin ramping up on their eligibility rules, within the next month. We'll introduce an engineer to the project team once it looks like we have a likely partner, so as to keep our burn rate as light as possible until there's active programming work to do.
 
+* Met with 2 potential program partners
+* Spoke with the team at the NYC Mayor's Office for Economic Opportunity about parallels between our initiative and their work on [ACCESS NYC](https://access.nyc.gov), a public screening tool that allows NYC residents to check their eligibility for a variety of social services.
+
 ### Phase 4 Background
 
 The main purpose of this phase is about expanding our partnership to new programs with different eligibility requirements, so we have to make sure that the story we're telling is clear. This phase began with a couple months of ramp-up for new team member Mike and a review/refinement of our explanatory materials. Mike's ramp-up was a good opportunity to run these materials through the perspective of a new project participant. Our next step is to identify our next partners. Once we've done so, we'll begin to work with policy subject matter experts at the partner agency to build our understanding of the program's eligibility rules.
