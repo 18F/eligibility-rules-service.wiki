@@ -4,9 +4,17 @@ During this engagement we’ll post brief weekly or bi-weekly reports on the act
 
 ## PHASE 4 - August 2019 to present
 
+### October 7-11
+
+This was an exciting and productive week! We're moving forward with our first Phase 4 discovery partnership (more information to come soon).
+
+* Planning/collaboration sessions with members of the [18F](https://18f.gsa.gov) Human Services Portfolio
+* Began staffing inquiry for first Phase 4 discovery partnership
+* Further outreach and conversation with three more potential discovery partnerships
+
 ### September 23-October 4
 
-It's time to get back to the regular updates.
+It's time to get back to regular updates.
 
 The team is currently meeting with programs to introduce the APIs Initiative to them and explore what partnership could look like. We're hoping to have at least one partner identified, and to begin ramping up on their eligibility rules, within the next month. We'll introduce an engineer to the project team once it looks like we have a likely partner, so as to keep our burn rate as light as possible until there's active programming work to do.
 
