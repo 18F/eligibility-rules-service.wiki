@@ -4,6 +4,15 @@ During this engagement we’ll post brief weekly or bi-weekly reports on the act
 
 ## PHASE 4 - August 2019 to present
 
+### October 14-25
+
+This sprint continued to be about securing partnership and planning for project management. Things took a bit of a slowdown due to some operational yearly 18F/GSA work, but we're back at it now!
+
+* Futures thinking activities and partner rubric definition
+* Ongoing staffing conversations for Phase 4 discovery partnership
+* Further outreach and conversation with potential discovery partners
+* Check-in with some private sector associates about ongoing work in the eligibility rules community
+
 ### October 7-11
 
 This was an exciting and productive week! We're moving forward with our first Phase 4 discovery partnership (more information to come soon).
