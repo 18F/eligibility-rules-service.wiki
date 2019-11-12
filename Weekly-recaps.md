@@ -4,7 +4,16 @@ During this engagement we’ll post brief weekly or bi-weekly reports on the act
 
 ## PHASE 4 - August 2019 to present
 
-### October 14-25
+### October 28 - November 8
+
+This was a productive sprint! We:
+
+* Met with another potential federal partner and introduced the initiative to them.
+* Worked with 18F staffing to identify an engineer who will join the team shortly.
+* Identified and planned work for the team to dig into once it's fully staffed.
+* Continued other ongoing partnership conversations.
+
+### October 14 - 25
 
 This sprint continued to be about securing partnership and planning for project management. Things took a bit of a slowdown due to some operational yearly 18F/GSA work, but we're back at it now!
 
@@ -13,7 +22,7 @@ This sprint continued to be about securing partnership and planning for project 
 * Further outreach and conversation with potential discovery partners
 * Check-in with some private sector associates about ongoing work in the eligibility rules community
 
-### October 7-11
+### October 7 - 11
 
 This was an exciting and productive week! We're moving forward with our first Phase 4 discovery partnership (more information to come soon).
 
@@ -21,7 +30,7 @@ This was an exciting and productive week! We're moving forward with our first Ph
 * Began staffing inquiry for first Phase 4 discovery partnership
 * Further outreach and conversation with three more potential discovery partnerships
 
-### September 23-October 4
+### September 23 - October 4
 
 It's time to get back to regular updates.
 
