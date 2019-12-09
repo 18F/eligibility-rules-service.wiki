@@ -1,8 +1,17 @@
-During this engagement we’ll post brief weekly or bi-weekly reports on the activities that have taken place during this project.
+During this engagement we’ll post brief weekly or bi-weekly-ish reports on the activities that have taken place during this project.
 
 ---
 
 ## PHASE 4 - August 2019 to present
+
+### November 12 - December 6
+
+This recap has been a little delayed because some of our prospective partner talks took a little longer to unfurl than expected, and I (Mike) turned my attention towards other projects while waiting so as to preserve our budget. However, we have some exciting news:
+
+* 🎉 Alex Soble, consulting engineer, has joined the team, and is ramping up on previous project phases and our existing codebase! 🎉
+* 🚀 We've locked-in the beginning of our first Phase 4 discovery partnership project for the week of December 16! 🚀
+
+Pretty soon these updates will start getting _very substantive_!
 
 ### October 28 - November 8
 
