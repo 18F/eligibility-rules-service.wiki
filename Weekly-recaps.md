@@ -21,6 +21,7 @@ We're happy to announce that we've begun work on our first Phase 4 Discovery Par
 - Further collaboration and inquiry into possible real-world applications for a Head Start eligibility API
 
 *Special note*
+
 This week was [Ed Mullen](https://github.com/edmullen)’s last week at 18F. Ed has been in many ways the main architect of this project’s vision and he has guided it purposefully and carefully during its previous phases. He’s been incredibly inspirational to us both and we wish him the best in his future endeavors (and aim to keep him in the loop on this work!). :tada: THANK YOU ED!! We love you. :tada:
 
 ### November 12 - December 6
