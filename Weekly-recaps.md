@@ -4,6 +4,25 @@ During this engagement we’ll post brief weekly or bi-weekly-ish reports on the
 
 ## PHASE 4 - August 2019 to present
 
+### December 9 - December 20
+
+We're happy to announce that we've begun work on our first Phase 4 Discovery Partnership with the *Office of Head Start*! This week we had a kick-off and our first working session. We're digging into understanding the eligibility rules and the unique operational parameters of the Head Start program, as well as its relationship with its grantees and beneficiaries.
+
+*What we did in this sprint*
+- Onboarded Alex!
+- Kicked off discovery with Head Start
+- Began analysis of Head Start eligibility rules and operations
+- Began technical investigation to evaluate [OpenFisca](https://openfisca.org/en/) as a possible fit for project needs/goals
+- Set a time for a wider combined team check-in in January (perhaps onsite)
+
+*What's up for the next sprint*
+- Continued outreach to new potential partners (3 active conversations ongoing)
+- Alex will begin technical prototyping to understand what an eligibility API for Head Start rules might look like
+- Further collaboration and inquiry into possible real-world applications for a Head Start eligibility API
+
+*Special note*
+This week was [Ed Mullen](https://github.com/edmullen)’s last week at 18F. Ed has been in many ways the main architect of this project’s vision and he has guided it purposefully and carefully during its previous phases. He’s been incredibly inspirational to us both and we wish him the best in his future endeavors (and aim to keep him in the loop on this work!). :tada: THANK YOU ED!! We love you. :tada:
+
 ### November 12 - December 6
 
 This recap has been a little delayed because some of our prospective partner talks took a little longer to unfurl than expected, and I (Mike) turned my attention towards other projects while waiting so as to preserve our budget. However, we have some exciting news:
