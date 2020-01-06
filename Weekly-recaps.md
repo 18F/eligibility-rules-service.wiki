@@ -4,6 +4,29 @@ During this engagement we’ll post brief weekly or bi-weekly-ish reports on the
 
 ## PHASE 4 - August 2019 to present
 
+### December 21, 2019 - January 3, 2020
+
+Happy New Year! We hope all our readers had a happy and restorative holiday season, and we wish everyone the best for 2020.
+
+Here’s what got done during this sprint:
+
+_What we did in this sprint_
+
+* Took some time to hang out with our friends and families for the holidays. ✨
+* Alex learned more about OpenFisca and used it to build an early prototype of Head Start’s eligibility rules. 🤖
+* Alex also began work on getting the prototype deployable via Cloud.gov! ☁️
+* Mike made a new introduction deck that can be delivered in 10 minutes, for those 30 minute meetings where everyone spends the first few minutes getting settled and then has to leave early. 🙃
+* Mike started work on a presentation deck for onboarding internal teammates/colleagues who could help us with partner outreach.
+* We did some housekeeping, cleaned up all our project notes and improved our WIP tracking in Trello.
+* We re-initiated one ongoing partner conversation and solidified a commitment to work together in early 2020! More details to come soon. 🎉
+* We scheduled presentations to other future partners/colleagues for the coming sprint.
+
+_What's up for the next sprint_
+* Demoing our OpenFisca-powered prototype to our Head Start partners
+* Working with Head Start to dive into the conversation about who among their audiences could best utilize an eligibility API, and how
+* Regrouping with our new pending partner to iron out expectations and scheduling, and see if we can get a jump on any work before they become available in February/March
+* Meeting with GSA colleagues within the Centers of Excellence and the Office of Evaluation Sciences to introduce them to the initiative
+
 ### December 9 - December 20
 
 We're happy to announce that we've begun work on our first Phase 4 Discovery Partnership with the *Office of Head Start*! This week we had a kick-off and our first working session. We're digging into understanding the eligibility rules and the unique operational parameters of the Head Start program, as well as its relationship with its grantees and beneficiaries.
