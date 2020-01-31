@@ -4,7 +4,7 @@ During this engagement we’ll post brief weekly or bi-weekly-ish reports on the
 
 ## PHASE 4 - August 2019 to present
 
-### January 4, 2019 - January 29, 2020
+### January 4, 2020 - January 29, 2020
 
 This weekly ship is more like a monthly ship. Apologies for the delay, but on the plus side: we got a **lot** done! 🚀
 
