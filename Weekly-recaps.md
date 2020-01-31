@@ -4,6 +4,29 @@ During this engagement we’ll post brief weekly or bi-weekly-ish reports on the
 
 ## PHASE 4 - August 2019 to present
 
+### January 4, 2019 - January 29, 2020
+
+This weekly ship is more like a monthly ship. Apologies for the delay, but on the plus side: we got a **lot** done! 🚀
+
+Here’s what happened during this sprint:
+
+_What we did in this sprint_
+
+* Mike presented the Eligibility APIs Initiative at 10x’s Lightning Talk, a public webcast hosted by digital.gov where active 10x teams shared about their projects ⚡️
+* Alex deployed our first Head Start prototype API, powered by OpenFisca, to cloud.gov ☁
+* Alex also prototyped a front-end UI pre-screener based on Head Start’s eligibility rules, using the US Web Design System ✨ 🇺🇸
+* Connected with the other 18F team working on a project with Head Start to learn from each other 🎓 🤓
+* Had several productive coworking meetings with Head Start to better understand their problem space and identify a real-world application for the eligibility API 🔎
+* Met with our TTS colleagues working as Presidential Innovation Fellows in the VA to understand their work in the eligibility space and their path towards API-ifying certain parts of the user journey for VA customers 🦅
+* Spoke to several very knowledgeable colleagues in the human services space to better identify effective leverage points within the eligibility workflow 🔄
+* Connected with colleagues in HUD, via the Centers of Excellence, to explore the applicability of our model within their operational space 🏢
+* As always, continued ongoing conversations with other potential partners as we seek 1-2 more partnerships during this phase. If you believe your agency may be a fit, please contact us! 👥 👋
+
+_What's up for the next sprint_
+* More collaborative work with Head Start to solidify a problem statement to conceptualize an application around
+* Sketch out prototype for a Federal Poverty Level API that could power both the Head Start Eligibility API and an eligibility API for our second human services partner
+
+
 ### December 21, 2019 - January 3, 2020
 
 Happy New Year! We hope all our readers had a happy and restorative holiday season, and we wish everyone the best for 2020.
