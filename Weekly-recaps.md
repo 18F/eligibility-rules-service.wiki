@@ -4,6 +4,29 @@ During this engagement we’ll post brief weekly or bi-weekly-ish reports on the
 
 ## PHASE 4 - August 2019 to present
 
+### January 30, 2019 - February 14, 2020
+ 
+Hi again! Here’s what the 10x Eligibility APIs Initiative has been up to for the last couple weeks.
+
+First off: We’re happy to officially announce our second partner for Phase 4: **Supplemental Nutrition Assistance Program (SNAP)**, within the U.S. Department of Agriculture’s Food and Nutrition Service Agency. SNAP serves roughly 40 million Americans and is a critical service for its recipients. We’re humbled and honored to have an opportunity to partner with them on this work.
+ 
+_What we did in this sprint_
+ 
+* Mike interviewed a Head Start grantee based in Massachusetts to learn more about the on-the-ground challenges inherent in running a Head Start program, and where there may be a good use for an eligibility API. 🎤
+* Mike created an interview protocol for our Head Start partners to review with their colleagues as part of recruiting for more grantee interviews this sprint. 📜
+* We formally kicked off our partnership with our federal SNAP team and began exploring SNAP’s eligibility rules. 📏
+* Alex began modeling financial elements of SNAP’s eligibility, and we reviewed a very early, partial prototype with our partners and got some very useful feedback for tuning it! 👷‍♂️
+* Alex built a very simple Federal Poverty Level (FPL) API that could be used to power both the SNAP and Head Start financial calculations. Alex also reached out to former colleagues at Code for America to learn from their experiences running a Federal Poverty Level API. 💻
+* We called in TTS’s Office of General Counsel to help us explore and de-risk open-source licensing questions related to our usage of the very helpful OpenFisca rules-as-code tool. 🏛
+ 
+_What’s up for the next sprint_
+* Reviewing the grantee interview protocol with Head Start 🔎
+* Continued collaborative work with Head Start - and soon, grantees! - to solidify a problem statement to ground an API-powered application  🕵️‍♂️
+* Alex will meet with a community organization in Chicago that works with SNAP beneficiaries to learn more 🏢
+* Further work with our SNAP partners to show our prototype to some other SNAP federal level staff to get their feedback on it, and learn from their perspectives 📣
+* Alex will convert the SNAP Python script he built into an OpenFisca-powered API 🔌
+
+
 ### January 4, 2020 - January 29, 2020
 
 This weekly ship is more like a monthly ship. Apologies for the delay, but on the plus side: we got a **lot** done! 🚀
