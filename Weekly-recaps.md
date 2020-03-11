@@ -4,6 +4,36 @@ During this engagement we’ll post brief weekly or bi-weekly-ish reports on the
 
 ## PHASE 4 - August 2019 to present
 
+### February 18, 2019 - March 6, 2020
+ 
+Update time! The Eligibility APIs team has gotten a _lot_ done in the last few weeks, despite some sick time, some vacation time, and an overall air of national unease. We hope you’re being safe and taking good care of yourselves and your friends and family.
+
+At 18F, we’re fortunate enough to have a distributed, or “remote first” workplace. If you’re finding yourself faced with distributed work for the first time, due to coronavirus circumstances, we have a couple blog posts about working remotely that you might find helpful for yourself or your organization:
+* [18F Blog: Best practices for distributed teams](https://18f.gsa.gov/2015/10/15/best-practices-for-distributed-teams/)
+* [forthcoming 18F blog post about distributed work - link to come when it’s published!]
+
+Back to the updates:
+ 
+_What we did in this sprint_
+ 
+* Started to build our understanding of states’ thoughts on the project idea, as well as some concerns they may have with the way our theorized solution allocates control/power over the system outputs. 🤔
+* Had a bevy of internal 18F meetings with some of our experienced colleagues in the Human Services portfolio. We learned about a Medicaid precedent for states to team up and build tech together, across state lines, which is very exciting and suggests some alternate routes towards systemic transformation! 🤖
+* Attended an Illinois Department of Human Services meeting, learned about many tech challenges facing IL human services systems, and made contacts who could (fingers crossed) help spark a partnership. ⚡️
+* Further refined our user interview protocol for building our understanding of the Head Start grantee experience. 📜
+* Improved technical section of project README for smoother onboarding and handoffs. 👨‍🏫
+* Connected with an expert and friend-of-the-show at Georgetown’s Massive Data Institute to further identify leverage points in the typical state/federal program interaction. 📏 
+* Built out a prototype SNAP API as well as a prototype SNAP eligibility pre-screener to show the API’s capability. We checked in with our SNAP partner along the way, and found that our modeling is accurate. 🎯
+* Deployed a demo of the prototype to Cloud.gov! ☁️
+* Reached out to HHS’s Assistant Secretary for Planning and Evaluation office about the potential to leverage some of our work to create a Federal Poverty Level API. 💻
+* Not project-specific, but Alex published a blog post about how people can create READMEs to help their teammates understand how best to work with them. Mike created a README in response. This is a great technique that we’d be thrilled for our readers to learn about and adopt!
+ 
+_What’s up for the next sprint_
+
+* Continue discussion re: Federal Poverty Level API
+* Further refinement of SNAP API prototype; adding new eligibility criteria
+* Contact several state program staffers who work on SNAP and/or Medicaid eligibility systems, to learn more about their workflow and where/if an eligibility API would make a significant impact.
+
+
 ### January 30, 2019 - February 14, 2020
  
 Hi again! Here’s what the 10x Eligibility APIs Initiative has been up to for the last couple weeks.
