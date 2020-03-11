@@ -25,7 +25,7 @@ _What we did in this sprint_
 * Built out a prototype SNAP API as well as a prototype SNAP eligibility pre-screener to show the API’s capability. We checked in with our SNAP partner along the way, and found that our modeling is accurate. 🎯
 * Deployed a demo of the prototype to Cloud.gov! ☁️
 * Reached out to HHS’s Assistant Secretary for Planning and Evaluation office about the potential to leverage some of our work to create a Federal Poverty Level API. 💻
-* Not project-specific, but Alex published a blog post about how people can create READMEs to help their teammates understand how best to work with them. Mike created a README in response. This is a great technique that we’d be thrilled for our readers to learn about and adopt!
+* Not project-specific, but Alex published a [post on the 18F blog](https://18f.gsa.gov/2020/03/05/readmes-for-you-and-me/) about how people can create READMEs to help their teammates understand how best to work with them. Mike created a README in response. This is a great technique that we’d be thrilled for our readers to learn about and adopt!
  
 _What’s up for the next sprint_
 
