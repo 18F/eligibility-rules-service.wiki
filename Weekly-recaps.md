@@ -4,7 +4,7 @@ During this engagement we’ll post brief weekly or bi-weekly-ish reports on the
 
 ## PHASE 4 - August 2019 to present
 
-### February 18, 2019 - March 6, 2020
+### February 18, 2020 - March 6, 2020
  
 Update time! The Eligibility APIs team has gotten a _lot_ done in the last few weeks, despite some sick time, some vacation time, and an overall air of national unease. We hope you’re being safe and taking good care of yourselves and your friends and family.
 
