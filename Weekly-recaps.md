@@ -4,6 +4,76 @@ During this engagement we’ll post brief weekly or bi-weekly-ish reports on the
 
 ## PHASE 4 - August 2019 to present
 
+### June 30, 2020
+
+Hello. As you can imagine, recent months have been full of twists and turns, and this initiative has been actively nurturing partnership opportunities while improving the core software package we've built. We're happy to say the Eligibility APIs Initiative is moving forward with a partnership in the state of Virginia, and we crafted a light strategy document to contextualize it. Read on for more details.
+
+#### Eligibility APIs + SNAP Benefit Calculators 
+
+The Human Services Eligibility APIs Initiative is partnering with the [Virginia Poverty Law Center](www.vplc.org) (VPLC) to test out an API-driven SNAP benefit calculator.
+
+Here’s why we are collaborating, what we hypothesize will come from the collaboration, and where we’ll go next if the collaboration is successful. 
+
+#### What is a SNAP benefit calculator?
+
+From the [Center on Budget and Policy Priorities](https://www.cbpp.org/research/food-assistance/snap-online-a-review-of-state-government-snap-websites): 
+
+_Benefit calculators are similar to eligibility screening tools; however, they also provide users with an estimate of the amount of benefits for which they might qualify. In addition to the perception that they are not eligible, a major reason low-income individuals do not participate in SNAP is they often believe that they would only receive a low amount of benefits. By giving interested individuals an estimate of their potential benefit amount, a benefit calculator addresses this concern and helps the individual to assess whether applying for assistance would be worth their time and energy._
+
+#### What is our SNAP Eligibility API prototype? 
+
+A software package that contains logic for the core rules of SNAP eligibility, with the ability to configure per-state. (Each state modifies the core federal SNAP rules to a certain extent.) 
+
+As an API, this software package can be used by other software — such as a benefit calculator — to model and estimate SNAP eligibility. 
+
+#### What do we expect to see by building benefit calculators using the SNAP Eligibility API prototype? 
+
+We hypothesize that building benefit calculators using our SNAP Eligibility API will deliver benefits over the short, medium, and long term: 
+
+* _Short term:_ The SNAP Eligibility API can be used to more quickly spin up benefit calculators that are mobile-friendly, plain language, and user-friendly. 
+
+* _Medium term:_ Because the SNAP Eligibility API is transparent (open-source) and verifiable (automated tests), in the medium term we hypothesize that it will allow more rapid implementation of new rules such as emergency allotments, as we wrote about on the 18F blog. 
+
+* _Long term:_ The API is designed so that it can be used to power more than one benefit calculator, across multiple states and/or organizations. Over the long run, we hypothesize this could be a working example of a shared software component — allowing organizations to pool resources for maintenance, feature development, and translations into other languages. This would also show the value of building eligibility software in an API-driven way. 
+
+#### How will we test the Virginia SNAP calculator? 
+
+We are working with Salaam B. of the Virginia Poverty Law Center to set up usability testing sessions over the next two weeks, with Virginia Legal Aid attorneys and with Virginia SNAP applicants. 
+
+We are also setting up usability testing using usertesting.com, scheduled to start on Wednesday July 1. 
+
+Based on the results of these usability tests, we will go through a round of improvements to the benefit calculator and possibly seek additional visual design input as well. 
+
+We aim to publish an initial version of the calculator on the VPLC website within the next 4-5 weeks. Because the calculator is built purely with HTML, CSS and Javascript, deployment should be as simple as publishing the static content to VPLC’s WordPress site. 
+
+#### Where might we go next in the Virginia SNAP space?
+
+We may learn from our usability testing that our calculator needs to be improved before we can deploy it successfully to the public. We’ll react to that information as we get it.
+
+If usability testing reveals that the minimum viable product (MVP) of the tool doesn’t yet address critical user needs, we may choose to add features to make it more viable (e.g. information about what documents will be required for a successful SNAP application, a document uploader functionality, etc.) and retest. 
+
+If the calculator tests successfully, we will deploy with VPLC and could even use that as a springboard towards deeper usage in Virginia - either by other Virginia nonprofits, or by Virginia Department of Social Services, perhaps eventually as an official Online Application for SNAP in a State (a la GetCalFresh in California). (Depending on the nature of the work, this may extend beyond the remit of the Eligibility APIs Initiative and either spin off a new 10x pitch or, if an appropriate partner is identified, an 18F project.)
+
+#### What will we do to scale Eligibility APIs beyond Virginia SNAP?
+
+If we successfully test and launch a Virginia SNAP benefit calculator in collaboration with VPLC, we will focus our efforts on expanding the breadth of that tool’s usage. There are two primary paths towards this goal:
+
+**1) Increase the number of states using our tool:**
+
+**Eligibility APIs as shared software:** Offer this benefit calculator product to more organizations in different states. 
+
+* _Value:_ Shows how building in an API-driven way can enable shared software between states, helping states reduce the cost of maintenance and building out new features. 
+* _Dependency:_ Partnership/interest from SNAP policy experts or program operators in additional states.
+* _Notes:_ The State Software Collaborative at the Beeck Center could be a natural collaborator in this work.
+
+**2) Increase the number of human services eligibility APIs:**
+
+**Eligibility APIs as integrated eligibility:** Write eligibility APIs for additional programs, so a benefit calculator could check eligibility for multiple programs using one user input (we’ve seen in multiple states that checking eligibility for multiple programs is an important user requirement). This would provide evidence for the value of emphasizing API-driven approaches in procurement language. 
+ 
+* _Value:_ Begin to create an eligibility API ecosystem where multiple programs utilize the technology.
+* _Dependency:_ Partnership with program policy experts at the state, federal, or local level.
+
+
 ### February 18, 2020 - March 6, 2020
  
 Update time! The Eligibility APIs team has gotten a _lot_ done in the last few weeks, despite some sick time, some vacation time, and an overall air of national unease. We hope you’re being safe and taking good care of yourselves and your friends and family.
